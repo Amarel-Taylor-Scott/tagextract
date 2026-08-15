@@ -1,0 +1,29 @@
+[
+  {
+    "inputs": {
+      "text": "Let me work through this.\n<thinking>The user wants the capital of Australia; Sydney is a trap, it's Canberra.</thinking>\n<answer confidence=\"high\">Canberra</answer>\nHope that helps!"
+    },
+    "parameters": {},
+    "expect": {
+      "thinking": [
+        "The user wants the capital of Australia; Sydney is a trap, it's Canberra."
+      ],
+      "answer": [
+        "Canberra"
+      ]
+    }
+  },
+  {
+    "inputs": {
+      "text": "<step>Parse the invoice header</step> then <step>Sum the line items</step> and finally <step>Emit the totals as JSON</step>"
+    },
+    "parameters": {},
+    "expect": {
+      "step": [
+        "Parse the invoice header",
+        "Sum the line items",
+        "Emit the totals as JSON"
+      ]
+    }
+  }
+]

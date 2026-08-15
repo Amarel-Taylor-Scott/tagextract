@@ -1,0 +1,38 @@
+[
+  {
+    "inputs": {
+      "text": "<step>Parse the invoice header</step> then <step>Sum the line items</step> and finally <step>Emit the totals as JSON</step>"
+    },
+    "parameters": {
+      "tag": "step"
+    },
+    "expect": [
+      "Parse the invoice header",
+      "Sum the line items",
+      "Emit the totals as JSON"
+    ]
+  },
+  {
+    "inputs": {
+      "text": "<result>The deployment completed with 3 warnings and"
+    },
+    "parameters": {
+      "tag": "result",
+      "partial": true
+    },
+    "expect": [
+      "The deployment completed with 3 warnings and"
+    ]
+  },
+  {
+    "inputs": {
+      "text": "<note><note>inner remark</note>outer remark</note> trailing prose"
+    },
+    "parameters": {
+      "tag": "note"
+    },
+    "expect": [
+      "<note>inner remark</note>outer remark"
+    ]
+  }
+]

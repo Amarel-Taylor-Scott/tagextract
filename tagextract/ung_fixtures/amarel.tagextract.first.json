@@ -1,0 +1,22 @@
+[
+  {
+    "inputs": {
+      "text": "Let me work through this.\n<thinking>The user wants the capital of Australia; Sydney is a trap, it's Canberra.</thinking>\n<answer confidence=\"high\">Canberra</answer>\nHope that helps!",
+      "default": null
+    },
+    "parameters": {
+      "tag": "answer"
+    },
+    "expect": "Canberra"
+  },
+  {
+    "inputs": {
+      "text": "Let me work through this.\n<thinking>The user wants the capital of Australia; Sydney is a trap, it's Canberra.</thinking>\n<answer confidence=\"high\">Canberra</answer>\nHope that helps!",
+      "default": "no verdict given"
+    },
+    "parameters": {
+      "tag": "verdict"
+    },
+    "expect": "no verdict given"
+  }
+]
