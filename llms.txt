@@ -1,0 +1,14 @@
+# tagextract
+
+> Pure-stdlib Python depth-aware scanner for extracting, stripping, or removing XML-like tags from prose and streaming LLM outputs without an XML parser.
+
+## Core Files
+
+- [README.md](https://github.com/Amarel-Taylor-Scott/tagextract/blob/main/README.md): Edge-case table, Python API, CLI usage, and algorithm summary.
+- [SKILL.md](https://github.com/Amarel-Taylor-Scott/tagextract/blob/main/SKILL.md): Agent skill guide including streaming completeness and 70% analog confidence calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/tagextract/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Linear-time balanced-delimiter scanning and LLM structured-tag extraction lineage.
+
+## Multi-Silo Org Brain Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator, bi-temporal episode ingester, and MCP server.
+- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain and [Analog Context Grader](https://app.teleionlabs.com/grader).
