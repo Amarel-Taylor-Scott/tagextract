@@ -1,0 +1,15 @@
+{"from": "github:Amarel-Taylor-Scott/tagextract", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/README.md#analog-0-100-calibration-and-multi-silo-org-brain-integration", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/README.md#api", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/README.md#cli", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/README.md#how-it-works", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/README.md#the-problem", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/SKILL.md", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tagextract", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tagextract/__init__.py", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tagextract/__main__.py", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tagextract/cli.py", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tagextract/extract.py", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tagextract/strip.py", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tagextract/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tagextract/tests", "to": "github:Amarel-Taylor-Scott/tagextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
